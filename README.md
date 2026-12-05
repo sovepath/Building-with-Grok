@@ -2,11 +2,10 @@
 
 中文为主 · short English below.
 
-这是一份 **公开快照**：从作者在 [Grok](https://grok.com) / Grok Bot 里自建的可复用技能（skills / workflows）中，挑出适合对外展示的部分整理而成，用于说明「如何用 AI 助手搭自定义流程」，而不是公司销售资料，也不是完整工作区镜像。
+这是一份 **公开快照**：从作者在 [Grok](https://grok.com) / Grok Bot 里自建的可复用技能（skills / workflows）中，挑出适合对外展示的部分整理而成，用于说明「如何用 AI 助手搭自定义流程」，不是完整工作区镜像。
 
 - 作者展示名：**sovpath** · X：[@JohnnyLBen](https://x.com/JohnnyLBen)
 - 作者不是专职程序员，日常是和 AI 一起做的 vibe coding / 流程编排。
-- 仓库里 **没有** 客户资料、合同订单、密钥、账单、内网路径或私有业务 SOP。
 - 许可：见 [`LICENSE`](./LICENSE)（MIT）。
 
 ## 这个仓库里有什么
@@ -34,8 +33,4 @@ Shows how a non–full-time programmer builds reusable agent workflows with AI (
 
 Included: request reframing, deep task diagnosis, blocked-task recovery, X-post reading in Chinese, and adapted notes for Tencent’s public Agently Mail CLI.  
 
-MIT licensed. This is a portfolio sample, not a sales kit and not a claim of open-source maintainer status.
-
-## Snapshot note
-
-Draft prepared as a tidy public-repo layout. Create an empty public GitHub repository yourself, then copy these files in (or push from a local clone). Do not commit secrets, `.env`, or customer files.
+MIT licensed. This is a portfolio sample, not a claim of open-source maintainer status.
