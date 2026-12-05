@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+secrets/
+.secrets/
+**/credentials*
+**/*token*
+node_modules/
+dist/
+build/
+.cache/
