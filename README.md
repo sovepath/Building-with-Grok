@@ -21,21 +21,6 @@
 
 每条技能都是一份给助手读的操作说明（`SKILL.md`），不是可执行二进制。你可以把同类文件放进自己的助手技能目录，按自己的环境改工具名。
 
-## 刻意没有收录的内容
-
-下列主题在作者私有工作区里有对应技能，但属于 **业务内部 / 个人基础设施**，本公开快照只记名称级说明，不附正文：
-
-- 销售订单登记与完成核验
-- 客户签回件归档与核验
-- 销售合同与开票
-- 协作表格上的销售台账操作（业务内部）
-- 档案路径备份与整洁
-- 产品 / 样品标签打印
-- 顾问通道与费用路由
-- 跨设备文件拷贝审批、个人待办同步清单
-
-也就是说：这里展示的是 **通用的「把助手用好」方法**，不是「如何跑通某家公司的内部业务流程」。
-
 ## 怎么自己试用（概念）
 
 1. 复制某个 `skills/*/SKILL.md` 到你使用的助手技能目录。
@@ -49,8 +34,8 @@ Shows how a non–full-time programmer builds reusable agent workflows with AI (
 
 Included: request reframing, deep task diagnosis, blocked-task recovery, X-post reading in Chinese, and adapted notes for Tencent’s public Agently Mail CLI.  
 
-**Not** included: customer data, contracts/orders, credentials, billing, private paths, or internal business SOPs. MIT licensed. This is a portfolio sample, not a sales kit and not a claim of open-source maintainer status.
+MIT licensed. This is a portfolio sample, not a sales kit and not a claim of open-source maintainer status.
 
 ## Snapshot note
 
-Draft prepared as a tidy public-repo layout. Create an empty public GitHub repository yourself, then copy these files in (or push from a local clone). Do not commit secrets, `.env`, customer files, or anything listed under “刻意没有收录的内容.”
+Draft prepared as a tidy public-repo layout. Create an empty public GitHub repository yourself, then copy these files in (or push from a local clone). Do not commit secrets, `.env`, or customer files.
